@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "libraryId": "time-trail-reading-club",
+  "repositoryId": 1512724364,
+  "revision": "3d6f6f0b180ac0cc8213d858e4fc698de5edb8c0",
+  "books": [
+    {
+      "bookId": "wind",
+      "editionId": "zh-1",
+      "title": "风从桥下过",
+      "author": "TimeTrail 样书",
+      "rightsId": "wind-sample-1",
+      "distribution": "full",
+      "discussionNumber": 1,
+      "discussionNodeId": "D_kwDOWipXjM4AsleL",
+      "format": "markdown",
+      "chapters": [
+        {
+          "id": "c01",
+          "path": "风从桥下过/01 起风.md",
+          "bytes": 25,
+          "gitBlob": "7d11178d7807390a90abb99ce652b122ef71c309",
+          "sha256": "a85fdd04eb29b0998335239624144f142118b5d07f4ad0562f85e12bc097d3a5"
+        },
+        {
+          "id": "c02",
+          "path": "风从桥下过/02 回声.md",
+          "bytes": 61,
+          "gitBlob": "e3a175c47023a625b2c4d32c3ab2396366a7b86d",
+          "sha256": "9ef58f6a0ebd3e34ab05d0799dac57b79cc85eae1d76ff25e1d89a3dd87d467f"
+        }
+      ],
+      "assets": []
+    }
+  ]
+}
